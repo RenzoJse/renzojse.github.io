@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Engineering case studies by Renzo José covering ObjectSim, a TCP client–server system, and distributed data architecture.">
+  <meta name="description" content="Engineering case studies by Renzo José covering ObjectSim, TCP networking, distributed data architecture, and the structural plan interpreter developed with Ingenium.">
   <meta name="theme-color" content="#0c100e">
   <title>Case studies · Renzo José</title>
   <link rel="canonical" href="https://renzojse.github.io/cases/">
   <link rel="alternate" hreflang="en" href="https://renzojse.github.io/cases/">
   <link rel="alternate" hreflang="es" href="https://renzojse.github.io/es/casos/">
   <link rel="alternate" hreflang="x-default" href="https://renzojse.github.io/cases/">
-  <link rel="stylesheet" href="../assets/site.css?v=3">
+  <link rel="stylesheet" href="../assets/site.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,6 +34,7 @@
     <h1>Case studies</h1>
     <nav class="case-index" aria-label="Case study index">
       <ul>
+        <li><a href="#ingenium">Ingenium <span aria-hidden="true">↓</span></a></li>
         <li><a href="#objectsim">ObjectSim <span aria-hidden="true">↓</span></a></li>
         <li><a href="#steam-client-server">Steam Client–Server <span aria-hidden="true">↓</span></a></li>
         <li><a href="#steam-data-architecture">Steam Data Architecture <span aria-hidden="true">↓</span></a></li>
@@ -41,6 +42,34 @@
     </nav>
 
     <div class="case-list">
+      <article class="case-study" id="ingenium" aria-labelledby="ingenium-title">
+        <header class="case-heading">
+          <p class="case-context">Ingenium · Academic–industry project</p>
+          <h2 id="ingenium-title">Structural Plan Interpreter</h2>
+          <ul class="tags"><li>C#</li><li>.NET 8</li><li>Python</li><li>Angular</li><li>PostgreSQL</li><li>OCR</li><li>IFC</li></ul>
+        </header>
+        <section class="case-section">
+          <h3>Problem</h3>
+          <p>Engineering teams often transcribe column geometry, dimensions, and annotations from PDF drawings by hand. The project set out to turn selected pages or regions into structured records while giving reviewers a way to inspect how the data was extracted.</p>
+        </section>
+        <section class="case-section">
+          <h3>Design decisions</h3>
+          <ul class="case-decisions">
+            <li><strong>Background analysis jobs.</strong> ASP.NET Core records each request and a background worker runs the analysis. That decouples PDF processing from the web request and lets the interface show job progress.</li>
+            <li><strong>Extraction tailored to drawing conventions.</strong> The Python pipeline combines OCR, rules matched to drawing layouts, and selective AI assistance. The approach accounts for differences in how drawings represent equivalent information.</li>
+            <li><strong>Human review before export.</strong> The Angular interface shows extracted data and warnings beside previews. Reviewers can correct the data before exporting it to Excel or IFC.</li>
+          </ul>
+        </section>
+        <section class="case-section">
+          <h3>My contribution</h3>
+          <p>I worked on analysis management in .NET and on the IFC export workflow across the Angular interface and Python processing. I also worked on the PDF cropping pipeline.</p>
+        </section>
+        <section class="case-section">
+          <h3>Result and trade-offs</h3>
+          <p>The application supports a complete workflow from PDF upload to export, with column and pillar drawings as its most mature use case. Extraction quality varies across drawing formats, so review and correction are part of the workflow.</p>
+        </section>
+      </article>
+
       <article class="case-study" id="objectsim" aria-labelledby="objectsim-title">
         <header class="case-heading">
           <p class="case-context">Team project · Universidad ORT Uruguay</p>

@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Casos de estudio de Renzo José sobre ObjectSim, un sistema cliente–servidor TCP y una arquitectura de datos distribuida.">
+  <meta name="description" content="Casos de estudio de Renzo José sobre ObjectSim, redes TCP, arquitectura de datos distribuida y el intérprete de planos desarrollado con Ingenium.">
   <meta name="theme-color" content="#0c100e">
   <title>Casos de estudio · Renzo José</title>
   <link rel="canonical" href="https://renzojse.github.io/es/casos/">
   <link rel="alternate" hreflang="en" href="https://renzojse.github.io/cases/">
   <link rel="alternate" hreflang="es" href="https://renzojse.github.io/es/casos/">
   <link rel="alternate" hreflang="x-default" href="https://renzojse.github.io/cases/">
-  <link rel="stylesheet" href="../../assets/site.css?v=3">
+  <link rel="stylesheet" href="../../assets/site.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Ir al contenido</a>
@@ -34,6 +34,7 @@
     <h1>Casos de estudio</h1>
     <nav class="case-index" aria-label="Índice de casos">
       <ul>
+        <li><a href="#ingenium">Ingenium <span aria-hidden="true">↓</span></a></li>
         <li><a href="#objectsim">ObjectSim <span aria-hidden="true">↓</span></a></li>
         <li><a href="#steam-client-server">Steam Cliente–Servidor <span aria-hidden="true">↓</span></a></li>
         <li><a href="#steam-data-architecture">Steam Data Architecture <span aria-hidden="true">↓</span></a></li>
@@ -41,6 +42,34 @@
     </nav>
 
     <div class="case-list">
+      <article class="case-study" id="ingenium" aria-labelledby="ingenium-title">
+        <header class="case-heading">
+          <p class="case-context">Ingenium · Proyecto académico-industrial</p>
+          <h2 id="ingenium-title">Structural Plan Interpreter</h2>
+          <ul class="tags"><li>C#</li><li>.NET 8</li><li>Python</li><li>Angular</li><li>PostgreSQL</li><li>OCR</li><li>IFC</li></ul>
+        </header>
+        <section class="case-section">
+          <h3>Problema</h3>
+          <p>Los equipos de ingeniería suelen transcribir a mano la geometría, las dimensiones y las anotaciones de columnas desde planos PDF. El proyecto buscó convertir páginas o regiones seleccionadas en registros estructurados que el equipo pudiera contrastar con el plano.</p>
+        </section>
+        <section class="case-section">
+          <h3>Decisiones de diseño</h3>
+          <ul class="case-decisions">
+            <li><strong>Análisis en segundo plano.</strong> ASP.NET Core registra cada solicitud y un worker ejecuta el análisis. Así, el procesamiento del PDF queda separado de la solicitud web y la interfaz puede mostrar el progreso.</li>
+            <li><strong>Extracción adaptada a las convenciones de dibujo.</strong> El procesamiento en Python combina OCR, reglas según el formato del plano y asistencia de IA cuando aporta valor. El enfoque contempla que distintos planos pueden representar la misma información de formas diferentes.</li>
+            <li><strong>Revisión humana antes de exportar.</strong> La interfaz en Angular muestra los datos extraídos y las advertencias junto a las vistas previas. El equipo puede corregir los datos antes de exportarlos a Excel o IFC.</li>
+          </ul>
+        </section>
+        <section class="case-section">
+          <h3>Mi aporte</h3>
+          <p>Trabajé en la gestión de análisis en .NET y en el flujo de exportación a IFC, con cambios en la interfaz Angular y en el procesamiento en Python. También trabajé en el recorte de PDF.</p>
+        </section>
+        <section class="case-section">
+          <h3>Resultado y contrapartidas</h3>
+          <p>La aplicación cubre el flujo completo desde la carga del PDF hasta la exportación. El caso más desarrollado es el de columnas y pilares. La calidad de la extracción varía según el formato del plano, por eso la revisión y la corrección forman parte del flujo.</p>
+        </section>
+      </article>
+
       <article class="case-study" id="objectsim" aria-labelledby="objectsim-title">
         <header class="case-heading">
           <p class="case-context">Proyecto en equipo · Universidad ORT Uruguay</p>

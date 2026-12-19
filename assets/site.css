@@ -221,6 +221,9 @@ h2 {
 
 .project:hover, .project:focus-within { border-color: #54714b; background: var(--surface-high); }
 
+.project-featured { grid-column: 1 / -1; }
+.project-featured p { max-width: 65ch; }
+
 .project-meta {
   display: flex;
   align-items: center;

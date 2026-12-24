@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Casos de estudio de Renzo José sobre ObjectSim, redes TCP, arquitectura de datos distribuida y el intérprete de planos desarrollado con Ingenium.">
+  <meta name="description" content="Casos profesionales de software sanitario y modernización de desarrollo, análisis de planos, ObjectSim, redes y arquitectura de datos.">
   <meta name="theme-color" content="#0c100e">
   <title>Casos de estudio · Renzo José</title>
   <link rel="canonical" href="https://renzojse.github.io/es/casos/">
@@ -34,6 +34,8 @@
     <h1>Casos de estudio</h1>
     <nav class="case-index" aria-label="Índice de casos">
       <ul>
+        <li><a href="#clinic-management">Gestión de policlínicos <span aria-hidden="true">↓</span></a></li>
+        <li><a href="#developer-enablement">Modernización y herramientas de desarrollo <span aria-hidden="true">↓</span></a></li>
         <li><a href="#ingenium">Ingenium <span aria-hidden="true">↓</span></a></li>
         <li><a href="#objectsim">ObjectSim <span aria-hidden="true">↓</span></a></li>
         <li><a href="#steam-client-server">Steam Cliente–Servidor <span aria-hidden="true">↓</span></a></li>
@@ -42,6 +44,61 @@
     </nav>
 
     <div class="case-list">
+      <article class="case-study" id="clinic-management" aria-labelledby="clinic-management-title">
+        <header class="case-heading">
+          <p class="case-context">Salud · Proyecto profesional</p>
+          <h2 id="clinic-management-title">Gestión de policlínicos</h2>
+          <ul class="tags"><li>C#</li><li>.NET</li><li>APIs REST</li><li>Salud</li></ul>
+        </header>
+        <section class="case-section">
+          <h3>Problema</h3>
+          <p>Los policlínicos necesitan una vista consistente de sus locales, pisos y salas, y de los profesionales que atienden en cada espacio.</p>
+        </section>
+        <section class="case-section">
+          <h3>Decisiones de diseño</h3>
+          <ul class="case-decisions">
+            <li><strong>Modelo de locales y salas.</strong> Organizar la estructura física de los policlínicos para consultar de forma consistente los espacios y asignaciones de atención.</li>
+            <li><strong>Integración con cartelería.</strong> Exponer una API que permita a las pantallas presentar la ubicación de los profesionales, separando su consumo de la interfaz de gestión.</li>
+          </ul>
+        </section>
+        <section class="case-section">
+          <h3>Mi aporte</h3>
+          <p>Desarrollé la aplicación y dejé funcionando el endpoint de cartelería. También trabajé en los flujos de CI/CD de la aplicación, con compilación y pruebas automatizadas.</p>
+        </section>
+        <section class="case-section">
+          <h3>Resultado y contrapartidas</h3>
+          <p>El endpoint de cartelería está operativo. La aplicación resuelve un flujo concreto de atención sanitaria; no se publican métricas de uso ni se afirma un despliegue generalizado.</p>
+        </section>
+      </article>
+
+      <article class="case-study" id="developer-enablement" aria-labelledby="developer-enablement-title">
+        <header class="case-heading">
+          <p class="case-context">Ingeniería de software · Iniciativas profesionales</p>
+          <h2 id="developer-enablement-title">Modernización y herramientas de desarrollo</h2>
+          <ul class="tags"><li>Angular</li><li>GitLab CI/CD</li><li>Kubernetes</li><li>Claude Code</li><li>DevSecOps</li></ul>
+        </header>
+        <section class="case-section">
+          <h3>Problema</h3>
+          <p>Un equipo que moderniza software legado necesita prácticas de desarrollo repetibles y componentes reutilizables. Usar IA sin estándares compartidos puede generar código inconsistente y más trabajo de mantenimiento.</p>
+        </section>
+        <section class="case-section">
+          <h3>Decisiones de diseño</h3>
+          <ul class="case-decisions">
+            <li><strong>Interfaces compartidas.</strong> Crear un paquete Angular de componentes como botones, dropdowns y patrones de interfaz para aplicaciones web .NET.</li>
+            <li><strong>Entrega repetible.</strong> Construir pipelines de CI/CD en GitLab e impulsar runners en Kubernetes, pruebas automatizadas, análisis de seguridad y controles de calidad.</li>
+            <li><strong>Guía reutilizable para agentes.</strong> Empaquetar instrucciones y skills específicas del entorno de trabajo en un plugin interno de Claude Code y automatizar la documentación de bases de conocimiento legadas.</li>
+          </ul>
+        </section>
+        <section class="case-section">
+          <h3>Mi aporte</h3>
+          <p>Creé el paquete de componentes y el plugin de Claude Code, desarrollé el flujo de documentación automatizada y di capacitaciones a compañeros. Impulsé GitLab CI/CD, runners en Kubernetes y observabilidad. También presenté propuestas de arquitectura para identidad centralizada y modernización web.</p>
+        </section>
+        <section class="case-section">
+          <h3>Resultado y contrapartidas</h3>
+          <p>Las herramientas reutilizables están disponibles y varias bases de conocimiento legadas quedaron documentadas. La adopción por el equipo, el despliegue más amplio y otras iniciativas de plataforma y documentación siguen en desarrollo o evaluación.</p>
+        </section>
+      </article>
+
       <article class="case-study" id="ingenium" aria-labelledby="ingenium-title">
         <header class="case-heading">
           <p class="case-context">Ingenium · Proyecto académico-industrial</p>

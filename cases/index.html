@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Engineering case studies by Renzo José covering ObjectSim, TCP networking, distributed data architecture, and the structural plan interpreter developed with Ingenium.">
+  <meta name="description" content="Professional healthcare software and engineering enablement, structural plan analysis, ObjectSim, networking, and distributed data architecture.">
   <meta name="theme-color" content="#0c100e">
   <title>Case studies · Renzo José</title>
   <link rel="canonical" href="https://renzojse.github.io/cases/">
@@ -34,6 +34,8 @@
     <h1>Case studies</h1>
     <nav class="case-index" aria-label="Case study index">
       <ul>
+        <li><a href="#clinic-management">Outpatient Clinic Management <span aria-hidden="true">↓</span></a></li>
+        <li><a href="#developer-enablement">Modernization &amp; Developer Enablement <span aria-hidden="true">↓</span></a></li>
         <li><a href="#ingenium">Ingenium <span aria-hidden="true">↓</span></a></li>
         <li><a href="#objectsim">ObjectSim <span aria-hidden="true">↓</span></a></li>
         <li><a href="#steam-client-server">Steam Client–Server <span aria-hidden="true">↓</span></a></li>
@@ -42,6 +44,61 @@
     </nav>
 
     <div class="case-list">
+      <article class="case-study" id="clinic-management" aria-labelledby="clinic-management-title">
+        <header class="case-heading">
+          <p class="case-context">Healthcare · Professional project</p>
+          <h2 id="clinic-management-title">Outpatient Clinic Management</h2>
+          <ul class="tags"><li>C#</li><li>.NET</li><li>REST APIs</li><li>Healthcare</li></ul>
+        </header>
+        <section class="case-section">
+          <h3>Problem</h3>
+          <p>Outpatient clinics need a consistent view of their facilities, floors, rooms and which professionals are attending in each space.</p>
+        </section>
+        <section class="case-section">
+          <h3>Design decisions</h3>
+          <ul class="case-decisions">
+            <li><strong>Facility and room model.</strong> Organize the physical structure of clinic sites so personnel and room assignments can be retrieved consistently.</li>
+            <li><strong>Digital signage integration.</strong> Expose an API that displays can use to present clinician locations, keeping display consumption separate from the management interface.</li>
+          </ul>
+        </section>
+        <section class="case-section">
+          <h3>My contribution</h3>
+          <p>I developed the application and delivered the working digital-signage endpoint. I also built CI/CD workflows for the application, including automated build and test stages.</p>
+        </section>
+        <section class="case-section">
+          <h3>Result and trade-offs</h3>
+          <p>The signage endpoint is operational. The application addresses a concrete healthcare workflow; wider rollout and usage metrics are not reported here.</p>
+        </section>
+      </article>
+
+      <article class="case-study" id="developer-enablement" aria-labelledby="developer-enablement-title">
+        <header class="case-heading">
+          <p class="case-context">Software engineering · Professional initiatives</p>
+          <h2 id="developer-enablement-title">Modernization &amp; Developer Enablement</h2>
+          <ul class="tags"><li>Angular</li><li>GitLab CI/CD</li><li>Kubernetes</li><li>Claude Code</li><li>DevSecOps</li></ul>
+        </header>
+        <section class="case-section">
+          <h3>Problem</h3>
+          <p>A team modernizing legacy software needs repeatable development practices and reusable components. Using AI without shared engineering standards can create inconsistent code and additional maintenance work.</p>
+        </section>
+        <section class="case-section">
+          <h3>Design decisions</h3>
+          <ul class="case-decisions">
+            <li><strong>Shared user interfaces.</strong> Create an Angular component package with common buttons, dropdowns and interface patterns for .NET web applications.</li>
+            <li><strong>Repeatable delivery.</strong> Build GitLab CI/CD pipelines and promote Kubernetes runners, automated tests, security scanning and code quality checks.</li>
+            <li><strong>Reusable agent guidance.</strong> Package domain-specific instructions and skills in an internal Claude Code plugin; use a workflow to extract documentation from legacy knowledge bases.</li>
+          </ul>
+        </section>
+        <section class="case-section">
+          <h3>My contribution</h3>
+          <p>I built the shared component package and the Claude Code plugin, developed automated documentation workflows, and introduced colleagues to the tools through workshops. I championed GitLab CI/CD, Kubernetes runners and observability. I also presented architecture proposals for centralized identity and website modernization.</p>
+        </section>
+        <section class="case-section">
+          <h3>Result and trade-offs</h3>
+          <p>Reusable tooling is available and several legacy knowledge bases have been documented. Team adoption, broader rollout, and longer-term modernization are ongoing. Additional internal platform and documentation initiatives are in development or being evaluated.</p>
+        </section>
+      </article>
+
       <article class="case-study" id="ingenium" aria-labelledby="ingenium-title">
         <header class="case-heading">
           <p class="case-context">Ingenium · Academic–industry project</p>
